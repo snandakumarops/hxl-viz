@@ -1,0 +1,22 @@
+{
+  "$attrs": {
+    "storefrontName": "The Green Fork",
+    "cuisine": "Vegan",
+    "status": "Active",
+    "averageReviewScore": 4.1,
+    "totalReviews": 8,
+    "rankShort": "#5 of 21",
+    "percentileLabel": "Top 24%",
+    "ratingPercentile": 80,
+    "sentimentLabel": "75% positive",
+    "sentimentPct": 75,
+    "priceShort": "26% below platform avg",
+    "momentumShort": "8 reviews in 30 days",
+    "insights": [
+      "Ranked #5 - closing a small rating gap would put this storefront in the platform top 3.",
+      "Prices are 26% below the platform average despite a strong rating - there may be headroom on top sellers.",
+      "No active promotions - a limited-time offer on a top item could lift order volume."
+    ],
+    "ctaLabel": "Start a Promotion"
+  }
+}

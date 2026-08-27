@@ -1,0 +1,288 @@
+{
+  "type": "mosaic",
+  "definition": "tile/mosaic",
+  "children": [
+    {
+      "definition": "tile/column",
+      "attributes": {
+        "gap": "sm"
+      },
+      "children": [
+        {
+          "definition": "tile/text",
+          "attributes": {
+            "text": "{!$attrs.storefrontName}",
+            "variant": "h2"
+          }
+        },
+        {
+          "definition": "tile/row",
+          "attributes": {
+            "gap": "xs",
+            "align": "center"
+          },
+          "children": [
+            {
+              "definition": "tile/badge",
+              "attributes": {
+                "label": "{!$attrs.cuisine}",
+                "variant": "outline"
+              }
+            },
+            {
+              "definition": "tile/badge",
+              "attributes": {
+                "label": "{!$attrs.status}",
+                "variant": "success"
+              }
+            }
+          ]
+        },
+        {
+          "definition": "tile/row",
+          "attributes": {
+            "gap": "sm",
+            "justify": "between",
+            "align": "stretch",
+            "isWrapped": false
+          },
+          "children": [
+            {
+              "definition": "tile/column",
+              "attributes": {
+                "gap": "xs",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "definition": "tile/text",
+                  "attributes": {
+                    "text": "{!$attrs.averageReviewScore}",
+                    "variant": "h3"
+                  }
+                },
+                {
+                  "definition": "tile/text",
+                  "attributes": {
+                    "text": "Avg Rating",
+                    "variant": "caption",
+                    "color": "muted"
+                  }
+                }
+              ]
+            },
+            {
+              "definition": "tile/column",
+              "attributes": {
+                "gap": "xs",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "definition": "tile/text",
+                  "attributes": {
+                    "text": "{!$attrs.totalReviews}",
+                    "variant": "h3"
+                  }
+                },
+                {
+                  "definition": "tile/text",
+                  "attributes": {
+                    "text": "Reviews",
+                    "variant": "caption",
+                    "color": "muted"
+                  }
+                }
+              ]
+            },
+            {
+              "definition": "tile/column",
+              "attributes": {
+                "gap": "xs",
+                "align": "center"
+              },
+              "children": [
+                {
+                  "definition": "tile/text",
+                  "attributes": {
+                    "text": "{!$attrs.rankShort}",
+                    "variant": "h3"
+                  }
+                },
+                {
+                  "definition": "tile/text",
+                  "attributes": {
+                    "text": "Rating Rank",
+                    "variant": "caption",
+                    "color": "muted"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "definition": "tile/row",
+          "attributes": {
+            "gap": "sm",
+            "justify": "between",
+            "align": "center",
+            "isWrapped": false
+          },
+          "children": [
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "Rating percentile",
+                "variant": "caption",
+                "color": "muted"
+              }
+            },
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "{!$attrs.percentileLabel}",
+                "variant": "caption",
+                "weight": "semibold"
+              }
+            }
+          ]
+        },
+        {
+          "definition": "tile/progress",
+          "attributes": {
+            "label": "Rating percentile",
+            "value": "{!$attrs.ratingPercentile}",
+            "shape": "linear",
+            "size": "md",
+            "color": "success"
+          }
+        },
+        {
+          "definition": "tile/row",
+          "attributes": {
+            "gap": "sm",
+            "justify": "between",
+            "align": "center",
+            "isWrapped": false
+          },
+          "children": [
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "Customer sentiment",
+                "variant": "caption",
+                "color": "muted"
+              }
+            },
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "{!$attrs.sentimentLabel}",
+                "variant": "caption",
+                "weight": "semibold"
+              }
+            }
+          ]
+        },
+        {
+          "definition": "tile/progress",
+          "attributes": {
+            "label": "Customer sentiment",
+            "value": "{!$attrs.sentimentPct}",
+            "shape": "linear",
+            "size": "md",
+            "color": "success"
+          }
+        },
+        {
+          "definition": "tile/row",
+          "attributes": {
+            "gap": "sm",
+            "justify": "between",
+            "align": "center",
+            "isWrapped": false
+          },
+          "children": [
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "Price vs platform",
+                "variant": "caption",
+                "color": "muted"
+              }
+            },
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "{!$attrs.priceShort}",
+                "variant": "caption",
+                "weight": "semibold"
+              }
+            }
+          ]
+        },
+        {
+          "definition": "tile/row",
+          "attributes": {
+            "gap": "sm",
+            "justify": "between",
+            "align": "center",
+            "isWrapped": false
+          },
+          "children": [
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "Review momentum",
+                "variant": "caption",
+                "color": "muted"
+              }
+            },
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "{!$attrs.momentumShort}",
+                "variant": "caption",
+                "weight": "semibold"
+              }
+            }
+          ]
+        },
+        {
+          "definition": "tile/text",
+          "attributes": {
+            "text": "Insights",
+            "variant": "h3"
+          }
+        },
+        {
+          "definition": "tile/column",
+          "attributes": {
+            "gap": "xs"
+          },
+          "meta": {
+            "forEach": "{!$attrs.insights}",
+            "forItem": "$insight"
+          },
+          "children": [
+            {
+              "definition": "tile/text",
+              "attributes": {
+                "text": "{!$insight}",
+                "variant": "caption"
+              }
+            }
+          ]
+        },
+        {
+          "definition": "tile/button",
+          "attributes": {
+            "label": "{!$attrs.ctaLabel}",
+            "variant": "primary"
+          }
+        }
+      ]
+    }
+  ]
+}
